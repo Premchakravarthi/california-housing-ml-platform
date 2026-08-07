@@ -237,7 +237,7 @@ with col2:
   )
 
   if predict_button:
-    api_url = "http://127.0.0.1:8000/predict"
+    api_url = "https://ca-housing-api.onrender.com/predict"
     payload = {
         "MedInc": med_inc,
         "HouseAge": house_age,
