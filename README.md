@@ -1,6 +1,6 @@
 # California Housing Price Predictor 🏡
 
-**[🔴 Try the live app here!](YOUR_STREAMLIT_LINK_HERE)**
+**[🔴 Try the live app here!](https://california-housing-ml-platform.streamlit.app/)**
 
 ## What is this?
 I built this project to learn how to connect a machine learning model to a live web frontend. It uses a custom-trained Random Forest model to predict house prices in California based on details like location, property age, and the number of rooms. 
