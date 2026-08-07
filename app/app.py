@@ -5,7 +5,7 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
 # 1. Initialize FastAPI app
-app = FastAPI(
+app=FastAPI(
     title="California Housing Price Prediction API",
     description="An API to predict median house values in California using a trained Linear Regression model.",
     version="1.0.0",
